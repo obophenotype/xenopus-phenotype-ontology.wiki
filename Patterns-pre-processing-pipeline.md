@@ -17,3 +17,4 @@ The pre-processing pipeline is run as follows
 * Run: `sh run.sh make prepare_release`
   * When this is done, create a new branch, and commit all changed files to the new branch
   * Publish branch on Github and create pull request
+* To regenerate everything from scratch, use `-B` whenever you do a make command, e.g.: `sh run.sh make prepare_release -B`
