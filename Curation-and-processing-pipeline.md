@@ -9,6 +9,13 @@ Create new XPO terms.
     * If you want to create a custom term label that differs from the one specified by the pattern, enter it into the `defined_class_name` column; otherwise, leave it blank.
 * Save the TSV file.
 
+Adding phenotype patterns to the XPO repository.
+* To add new classes to a pattern not previously used by the XPO, first look for the pattern in [uPheno](https://github.com/obophenotype/upheno). If the one you need exists, create a new TSV file corresponding to the pattern and add the PURL of the uPheno YAML file to the `/path/to/xenopus-phenotype-ontology/src/patterns/dosdp-patterns/external.txt` file. (More details to come.)
+* Add new terms to the TSV file as described above.
+
+Requesting a new phenotype pattern.
+* If an adequate pattern does not exist in uPheno, create one and make a pull request (details to come).
+
 The pre-processing pipeline is run as follows
 * Merge any pull requests on GitHub you think should be merged
 * Make sure you pull all changes to your local xpo repo (git pull)
