@@ -1,4 +1,13 @@
-**This is a stub, documentation follows soon**
+**This is a stub. Documentation is currently in development.**
+
+Create new XPO terms.
+* To add new classes to a currently used pattern, open the relevant TSV file in: `/path/to/xenopus-phenotype-ontology/src/patterns/data/manual`
+* On a new line under the existing entries, enter the ontology ID and label in the appropriate columns for each variable (there will be one or more).
+  * For example, to create a class for _absent tail_:
+    * Open the abnormalAbsenceOfAnatomicalEntity.tsv file and enter `XAO:0003026` and `tail` in the `anatomical_entity` and `anatomical_entity_label` columns, respectively.
+    * Leave the `defined_class` column blank, as a new URI will be generated and filled in here by the processing scripts.
+    * If you want to create a custom term label that differs from the one specified by the pattern, enter it into the `defined_class_name` column; otherwise, leave it blank.
+* Save the TSV file.
 
 The pre-processing pipeline is run as follows
 * Merge any pull requests on GitHub you think should be merged
