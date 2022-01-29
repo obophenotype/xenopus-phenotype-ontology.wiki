@@ -5,7 +5,7 @@ Create new XPO terms.
 * On a new line under the existing entries, enter the ontology ID and label in the appropriate columns for each variable (there will be one or more).
   * For example, to create a class for _absent tail_:
     * Open the abnormalAbsenceOfAnatomicalEntity.tsv file and enter 'XAO:0003026' and 'tail' in the 'anatomical_entity' and 'anatomical_entity_label' columns, respectively.
-    * Leave the 'defined_class' column blank, as a new URI will be generated and filled in here by the processing scripts.
+    * Leave the 'defined_class' column blank, as a new IRI will be generated and filled in here by the processing scripts.
     * If you want to create a custom term label that differs from the one specified by the pattern, enter it into the 'defined_class_name' column; otherwise, leave it blank.
 * Save the TSV file.
 
